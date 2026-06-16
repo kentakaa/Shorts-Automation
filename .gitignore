@@ -1,0 +1,14 @@
+# 🛑 1. SENSITIVE CREDENTIALS & API KEYS (Never push these!)
+.env
+modules/credentials.json
+modules/token.json
+
+# 🎥 2. HEAVY MEDIA & GENERATED ASSETS (Git is for code, not 600MB videos)
+background_videos/
+output/
+temp/
+
+# 🐍 3. PYTHON AUTO-GENERATED CLUTTER
+__pycache__/
+*.pyc
+*.pyo
